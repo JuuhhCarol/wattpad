@@ -1,4 +1,5 @@
-namespace wattpad.models;
+namespace wattpad.Models;
+
 
 public class User 
 {  
