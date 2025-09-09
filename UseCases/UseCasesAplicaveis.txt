@@ -1,0 +1,14 @@
+Users:
+CreateProfile => cria normal
+Login => Autentificação JWT, não precisa criptografar a senha e pode cadastrar direto no banco
+
+
+fics:
+CreateFanfic => Uma fanfic tem limite de 100 linhas, 1000 palavras e 6000 caracteres
+DeleteFanfic => Pelo ID caso o usuario seja dono dela
+
+lists:
+CreateList
+EditList => se for dono, adiciona uma fic pelo ID 
+GetList => busca pelo titulo com data de modificação, 
+lista de titulos de livros com seus respectivos nome de autores
